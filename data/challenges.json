@@ -1990,5 +1990,11 @@
     "tecnica": "Pintura",
     "tema": "Tecnologia",
     "elemento": "Planta carnívora"
+  },
+  {
+    "date": "2026-12-10",
+    "tecnica": "Aquarela",
+    "tema": "Futuro distópico",
+    "elemento": "Fragmentos"
   }
 ]
